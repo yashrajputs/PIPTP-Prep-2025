@@ -37,23 +37,18 @@ class Main {
         // Handle negative numbers
         boolean isNegative1 = input1.startsWith("-");
         boolean isNegative2 = input2.startsWith("-");
-        
-        // Remove negative signs if present
         if (isNegative1) input1 = input1.substring(1);
         if (isNegative2) input2 = input2.substring(1);
-        
-        // If both negative, result is negative
+       
         if (isNegative1 && isNegative2) {
             return "-" + addStrings(input1, input2);
         }
         
-        // If both positive, just add
         if (!isNegative1 && !isNegative2) {
             return addStrings(input1, input2);
         }
         
-        // If one is negative and one positive, handle separately
-        // For this example, we'll assume we only need to handle positive numbers
+        
         return addStrings(input1, input2);
     }
 }
